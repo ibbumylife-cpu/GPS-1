@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+# Never upload your signing key
+*.jks
+*.keystore
+keystore-base64.txt
